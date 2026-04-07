@@ -1,0 +1,11 @@
+{
+  "replace": true,
+  "values": [
+    "elderrune:frosted_taiga",
+    "elderrune:boreal_forest",
+    "elderrune:shadowed_pine_grove",
+    "elderrune:frosted_grove",
+    "elderrune:frosted_fungal_glade",
+    "elderrune:frozen_bog"
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "temperature": 0.5,
+  "downfall": 0.5,
+  "has_precipitation": false,
+  "effects": {
+    "sky_color": 7241666,
+    "fog_color": 13625087,
+    "water_color": 6530546,
+    "water_fog_color": 4024752
+  },
+  "carvers": [],
+  "spawners": {
+    "monster": [
+      {
+        "type": "minecraft:enderman",
+        "weight": 10,
+        "minCount": 4,
+        "maxCount": 4
+      }
+    ],
+    "creature": []
+  },
+  "spawn_costs": {},
+  "features": [
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [
+      "elderrune:amethyst_cluster_patch_placed",
+      "elderrune:amethyst_cluster_wall_east_placed",
+      "elderrune:amethyst_cluster_wall_north_placed",
+      "elderrune:amethyst_cluster_wall_south_placed",
+      "elderrune:amethyst_cluster_wall_west_placed",
+      "elderrune:end_crystal_shrub_placed",
+      "elderrune:end_stone_spire_tree_placed",
+      "elderrune:frost_mushroom_patch_placed",
+      "elderrune:frost_shrub_placed",
+      "elderrune:ice_boulder_placed",
+      "elderrune:ice_spike_large_placed",
+      "elderrune:ice_spike_small_placed",
+      "elderrune:obsidian_spire_tree_placed"
+    ]
+  ]
+}

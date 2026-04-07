@@ -1,0 +1,13 @@
+{
+  "replace": true,
+  "values": [
+    "elderrune:tundra_wastes",
+    "elderrune:frosted_taiga",
+    "elderrune:crystal_frostlands",
+    "elderrune:frosted_meadows",
+    "elderrune:frozen_bog",
+    "elderrune:frosted_grove",
+    "elderrune:boreal_forest",
+    "elderrune:snow_beaches"
+  ]
+}

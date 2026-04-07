@@ -1,0 +1,8 @@
+{
+  "replace": true,
+  "values": [
+    "elderrune:boreal_forest",
+    "elderrune:shadowed_pine_grove",
+    "elderrune:frosted_grove"
+  ]
+}

@@ -1,0 +1,39 @@
+actionbar-update-seconds: 1
+energy:
+  max-energy: 3
+trust:
+  max-trusted: 4
+  action-cooldown-seconds: 20
+rune-item:
+  material: ECHO_SHARD
+  custom-model-data-start: 8100
+  glow: true
+damage-calculation:
+  calibrate-for-prot4-diamond: true
+  # When calibration is enabled:
+  # rawDamage = configuredAbilityDamage / final-damage-multiplier
+  # Example: if only 8% of raw gets through armor/effects, set 0.08.
+  # Then config value 10 means target takes ~10 HP final (on your calibrated setup).
+  final-damage-multiplier: 0.30
+ability-damage:
+  ghost:
+    gravebound_hex: 6.0
+  shadow:
+    void_step: 5.5
+    dread_maw: 3.0
+    umbral_predator_bonus: 1.0
+  lightning:
+    heaven_piercer: 4.0
+    thunder_dominion: 1.0
+  fire:
+    cruel_sun: 8.0
+    inferno_surge_tick: 1.5
+  blood:
+    hemorrhage_ring: 2.5
+  light:
+    judgement_arc: 12.0
+    sanctuary_tick: 4.0
+  power:
+    impact_breaker: 3.0
+  gravity:
+    meteor_collapse: 10.0

@@ -1,0 +1,20 @@
+{
+  "replace": true,
+  "values": [
+    "elderrune:frosted_meadows",
+    "elderrune:boreal_forest",
+    "elderrune:shadowed_pine_grove",
+    "elderrune:tundra_wastes",
+    "elderrune:nordic_highlands",
+    "elderrune:frosted_grove",
+    "elderrune:frozen_bog",
+    "elderrune:nordic_peaks",
+    "elderrune:frosted_taiga",
+    "elderrune:crystal_frostlands",
+    "elderrune:frosted_fungal_glade",
+    "elderrune:snow_beaches",
+    "elderrune:frozen_streams",
+    "elderrune:nordic_fjords",
+    "minecraft:frozen_ocean"
+  ]
+}

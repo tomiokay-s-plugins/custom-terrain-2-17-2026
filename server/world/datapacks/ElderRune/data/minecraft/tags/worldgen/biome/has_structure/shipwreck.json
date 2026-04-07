@@ -1,0 +1,9 @@
+{
+  "replace": true,
+  "values": [
+    "elderrune:nordic_fjords",
+    "elderrune:snow_beaches",
+    "elderrune:frozen_streams",
+    "minecraft:frozen_ocean"
+  ]
+}

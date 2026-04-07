@@ -1,0 +1,10 @@
+{
+  "replace": true,
+  "values": [
+    "elderrune:tundra_wastes",
+    "elderrune:crystal_frostlands",
+    "elderrune:frosted_meadows",
+    "elderrune:frozen_bog",
+    "elderrune:frosted_grove"
+  ]
+}

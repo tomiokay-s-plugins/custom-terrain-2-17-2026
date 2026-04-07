@@ -1,0 +1,50 @@
+{
+  "feature": "elderrune:dead_bush_patch",
+  "placement": [
+    {
+      "type": "minecraft:rarity_filter",
+      "chance": 10
+    },
+    {
+      "type": "minecraft:in_square"
+    },
+    {
+      "type": "minecraft:heightmap",
+      "heightmap": "WORLD_SURFACE_WG"
+    },
+    {
+      "type": "minecraft:block_predicate_filter",
+      "predicate": {
+        "type": "minecraft:matching_blocks",
+        "offset": [
+          0,
+          -1,
+          0
+        ],
+        "blocks": [
+          "minecraft:grass_block",
+          "minecraft:dirt",
+          "minecraft:podzol",
+          "minecraft:coarse_dirt",
+          "minecraft:mycelium",
+          "minecraft:mud",
+          "minecraft:stone",
+          "minecraft:andesite",
+          "minecraft:gravel",
+          "minecraft:sand",
+          "minecraft:snow_block",
+          "minecraft:packed_ice",
+          "minecraft:blue_ice",
+          "minecraft:moss_block",
+          "minecraft:netherrack",
+          "minecraft:basalt",
+          "minecraft:blackstone",
+          "minecraft:end_stone"
+        ]
+      }
+    },
+    {
+      "type": "minecraft:biome"
+    }
+  ]
+}
